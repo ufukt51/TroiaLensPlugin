@@ -108,7 +108,7 @@ Geliştiriciler için: `DevTools=1` ayarıyla eklenti menüsüne **Geliştirici 
 
 - Notepad++ 64 bit, 8.4 veya daha yeni bir sürüm
 - Microsoft Edge WebView2 Runtime (Windows 11'de hazır gelir)
-- Derlemek için: .NET SDK, .NET Framework 4.8 geliştirici paketi, `ildasm.exe` ve Node.js 22.12 veya daha yeni bir sürüm
+- Derlemek için: .NET 11 SDK, .NET Framework 4.8 geliştirici paketi, `ildasm.exe` ve Node.js 22.12 veya daha yeni bir sürüm
 
 ## Kurulum
 
