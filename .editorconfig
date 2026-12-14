@@ -1,2 +1,5 @@
 [*.cs]
 dotnet_analyzer_diagnostic.category-Style.severity = none
+dotnet_diagnostic.IDE0022.severity = none
+dotnet_diagnostic.IDE0008.severity = none
+dotnet_diagnostic.IDE0032.severity = none
